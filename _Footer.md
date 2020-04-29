@@ -1,0 +1,1 @@
+Copyright: Outlander[2020]
